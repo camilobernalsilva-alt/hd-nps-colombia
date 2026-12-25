@@ -32,7 +32,7 @@ La hoja crea sola sus pestañas: **Estado** (los datos; no se edita a mano), **U
 
 1. Abre la página, elige **Crear cuenta** y regístrate con `camilo.bernal@hdlao.com`: esa cuenta es el administrador principal.
 2. Comparte el enlace y, por un canal privado, la clave del equipo.
-3. Cada persona crea su cuenta con la clave del equipo, su correo **@hdlao.com** y una contraseña personal, y después ingresa con esos tres datos.
+3. Cada persona crea su cuenta con la clave del equipo, su correo **@hdlao.com** y una contraseña personal, escribe el **código de 6 dígitos** que llega a su correo (vence en 10 minutos) y queda **Pendiente** hasta que un administrador la apruebe.
 
 ## Administración
 
